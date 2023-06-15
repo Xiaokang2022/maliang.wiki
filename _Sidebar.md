@@ -1,4 +1,4 @@
-* [主页](https://github.com/Xiaokang2022/tkintertools/wiki/home)
+* [Wiki 主页](https://github.com/Xiaokang2022/tkintertools/wiki/Wiki%20主页)
 
 * 教程目录
 

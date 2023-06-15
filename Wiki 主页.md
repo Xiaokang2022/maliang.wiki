@@ -1,7 +1,4 @@
-tkintertools wiki
------------------
-
-欢迎来到 tkintertools 的 wiki！这里有最详细、最完整的使用教程和详细文档！
+欢迎来到 tkintertools 的 Wiki！这里有最详细、最完整的使用教程和详细文档！
 
 **特别注意**: 教程和文档对应 tkintertools 的版本为 2.6.5(dev)
 
@@ -26,4 +23,4 @@ tkintertools wiki
 6. [全部常量](https://github.com/Xiaokang2022/tkintertools/wiki/全部常量)
 
 ---
-当前 wiki 正在逐步完善中，空缺的部分会慢慢补充完整的！感谢大家的支持！
+当前 Wiki 正在逐步完善中，空缺的部分会慢慢补充完整的！感谢大家的支持！
