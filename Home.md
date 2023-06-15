@@ -7,23 +7,23 @@ tkintertools wiki
 
 ### 教程目录
 
-1. [安装 tkintertools](https://github.com/Xiaokang2022/tkintertools/wiki/install)
-2. [认识 tkintertools](https://github.com/Xiaokang2022/tkintertools/wiki/tkintertools)
-3. [尝试编写你的第一个 tkintertools 程序](https://github.com/Xiaokang2022/tkintertools/wiki/first)
-4. [学会一些实用的小技巧](https://github.com/Xiaokang2022/tkintertools/wiki/trick)
-5. [混合使用 tkinter](https://github.com/Xiaokang2022/tkintertools/wiki/mix)
-6. [tkintertools 进阶](https://github.com/Xiaokang2022/tkintertools/wiki/enhance)
-7. [学会用 tkintertools 绘制 3D 对象](https://github.com/Xiaokang2022/tkintertools/wiki/3d)
-8. [实战项目推荐](https://github.com/Xiaokang2022/tkintertools/wiki/projects)
+1. [安装 tkintertools](https://github.com/Xiaokang2022/tkintertools/wiki/安装%20tkintertools)
+2. [认识 tkintertools](https://github.com/Xiaokang2022/tkintertools/wiki/认识%20tkintertools)
+3. [尝试编写你的第一个 tkintertools 程序](https://github.com/Xiaokang2022/tkintertools/wiki/尝试编写你的第一个%20tkintertools%20程序)
+4. [学会一些实用的小技巧](https://github.com/Xiaokang2022/tkintertools/wiki/学会一些实用的小技巧)
+5. [混合使用 tkinter](https://github.com/Xiaokang2022/tkintertools/wiki/混合使用%20tkinter)
+6. [tkintertools 进阶](https://github.com/Xiaokang2022/tkintertools/wiki/tkintertools%20进阶)
+7. [学会用 tkintertools 绘制 3D 对象](https://github.com/Xiaokang2022/tkintertools/wiki/学会用%20tkintertools%20绘制%203D%20对象)
+8. [实战项目推荐](https://github.com/Xiaokang2022/tkintertools/wiki/实战项目推荐)
 
 ### 文档目录
 
-1. [主要的容器类](https://github.com/Xiaokang2022/tkintertools/wiki/containers)
-2. [主要的虚拟控件类](https://github.com/Xiaokang2022/tkintertools/wiki/widgets)
-3. [主要的工具类](https://github.com/Xiaokang2022/tkintertools/wiki/tool_classes)
-4. [主要的工具函数](https://github.com/Xiaokang2022/tkintertools/wiki/tool_funcs)
-5. [3D 绘图子模块](https://github.com/Xiaokang2022/tkintertools/wiki/tools_3d)
-6. [全部常量](https://github.com/Xiaokang2022/tkintertools/wiki/constants)
+1. [主要的容器类](https://github.com/Xiaokang2022/tkintertools/wiki/主要的容器类)
+2. [主要的虚拟控件类](https://github.com/Xiaokang2022/tkintertools/wiki/主要的虚拟控件类)
+3. [主要的工具类](https://github.com/Xiaokang2022/tkintertools/wiki/主要的工具类)
+4. [主要的工具函数](https://github.com/Xiaokang2022/tkintertools/wiki/主要的工具函数)
+5. [3D 绘图子模块](https://github.com/Xiaokang2022/tkintertools/wiki/3D%20绘图子模块)
+6. [全部常量](https://github.com/Xiaokang2022/tkintertools/wiki/全部常量)
 
 ---
 当前 wiki 正在逐步完善中，空缺的部分会慢慢补充完整的！感谢大家的支持！
