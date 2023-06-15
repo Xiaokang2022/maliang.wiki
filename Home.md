@@ -7,7 +7,7 @@ tkintertools wiki
 
 ### 教程目录
 
-1. [安装 tkintertools](tutorials/install.md)
+1. [安装 tkintertools](./tutorials/install.md)
 2. [认识 tkintertools](tutorials/tkintertools.md)
 3. [尝试编写你的第一个 tkintertools 程序](tutorials/first.md)
 4. [学会一些实用的小技巧](tutorials/trick.md)
