@@ -16,7 +16,7 @@ tkintertools 是跨平台的，至少可以在下面多个平台上运行：
 
 相关的依赖包（小部分 Python 没有自带）：
 
-![tkinter](https://img.shields.io/badge/tkinter-8.6-blue)
+![tkinter](https://img.shields.io/badge/tkinter-8.6.*-yellow)
 
 ## 获取方式
 
@@ -28,14 +28,8 @@ pip install tkintertools
 
 ## 获取开发版
 
-
 若想要提前获取更多新功能的 `tkintertools`，可以安装 dev 版的 `tkintertools`！
 
 ```
 pip install tkintertools-dev
 ```
-
----
-
-了解更多新功能，请见 `tkintertools` 主页：https://github.com/Xiaokang2022/tkintertools
-
