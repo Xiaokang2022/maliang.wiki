@@ -1,6 +1,6 @@
-欢迎来到 tkintertools 的 Wiki！这里有最详细、最完整的使用教程和详细文档！
+嗨~欢迎来到 tkintertools 的 Wiki！这里有最详细、最完整的使用教程和详细文档！
 
-**特别注意**: 教程和文档对应 tkintertools 的版本为 2.6.5(dev)
+**特别注意**: 当前的教程和文档对应 tkintertools 的版本为 2.6.5(dev)
 
 ### 教程目录
 

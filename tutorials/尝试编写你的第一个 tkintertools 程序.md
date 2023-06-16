@@ -83,7 +83,7 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_1.png"/>
+<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_1.png" alt="pic_1.png" />
 </details>
 
 ### 第二步：添加按钮和文本输入框
@@ -105,7 +105,7 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_2.png"/>
+<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_2.png" alt="pic_2.png" />
 </details>
 
 ### 第三步：给按钮添加相应的功能
