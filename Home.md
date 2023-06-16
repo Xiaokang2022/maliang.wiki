@@ -22,5 +22,12 @@
 5. [3D 绘图子模块](https://github.com/Xiaokang2022/tkintertools/wiki/3D%20绘图子模块)
 6. [全部常量](https://github.com/Xiaokang2022/tkintertools/wiki/全部常量)
 
+### 更多
+
+* [仓库介绍](https://github.com/Xiaokang2022/tkintertools/blob/master/README.md)
+* [更新日志](https://github.com/Xiaokang2022/tkintertools/blob/master/CHANGELOG.md)
+* [阶段目标](https://github.com/Xiaokang2022/tkintertools/blob/master/TODO.md)
+* [项目证书](https://github.com/Xiaokang2022/tkintertools/blob/master/LICENSE.txt)
+
 ---
 当前 Wiki 正在逐步完善中，空缺的部分会慢慢补充完整的！感谢大家的支持！
