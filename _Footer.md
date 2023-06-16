@@ -4,4 +4,6 @@
 ·
 [提交贡献](https://github.com/Xiaokang2022/tkintertools/pulls)
 ·
+[讨论交流](https://github.com/Xiaokang2022/tkintertools/discussions)
+·
 [联系我们](mailto:2951256653@qq.com)
