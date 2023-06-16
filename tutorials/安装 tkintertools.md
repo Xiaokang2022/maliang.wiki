@@ -1,4 +1,4 @@
-### 运行环境
+## 运行环境
 
 tkintertools 是跨平台的，至少可以在下面多个平台上运行：
 
@@ -18,7 +18,7 @@ tkintertools 是跨平台的，至少可以在下面多个平台上运行：
 
 ![tkinter](https://img.shields.io/badge/tkinter-8.6-blue)
 
-### 获取方式
+## 获取方式
 
 可以通过 Python 的包下载工具 `pip` 来直接从 PyPi 上获取 `tkintertools`！
 
@@ -26,7 +26,7 @@ tkintertools 是跨平台的，至少可以在下面多个平台上运行：
 pip install tkintertools
 ```
 
-### 获取开发版
+## 获取开发版
 
 
 若想要提前获取更多新功能的 `tkintertools`，可以安装 dev 版的 `tkintertools`！
