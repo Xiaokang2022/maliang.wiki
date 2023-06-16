@@ -83,7 +83,7 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="../res/pic_1.png"/>
+<img src="Wiki/pic_1.png"/>
 </details>
 
 ### 第二步：添加按钮和文本输入框
@@ -105,7 +105,7 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="../res/pic_2.png"/>
+<img src="Wiki/pic_2.png"/>
 </details>
 
 ### 第三步：给按钮添加相应的功能
@@ -136,4 +136,4 @@ root.mainloop()
 
 在程序的源代码中，我们将鼠标移至我们想要查看的类的方法或者函数名上面时，过一会儿会弹出一个小窗，告诉我们简明文档。
 
-![type_hint_vscode.png](../res/type_hint_vscode.png)
+![type_hint_vscode.png](readme_res/type_hint_vscode.png)
