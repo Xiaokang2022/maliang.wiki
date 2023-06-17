@@ -1,9 +1,9 @@
 [代码仓库](https://github.com/Xiaokang2022/tkintertools)
 ·
-[问题反馈](https://github.com/Xiaokang2022/tkintertools/issues)
+[问题反馈](../issues)
 ·
-[提交贡献](https://github.com/Xiaokang2022/tkintertools/pulls)
+[提交贡献](../pulls)
 ·
-[讨论交流](https://github.com/Xiaokang2022/tkintertools/discussions)
+[讨论交流](../discussions)
 ·
 [联系我们](mailto:2951256653@qq.com)
