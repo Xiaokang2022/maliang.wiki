@@ -1,4 +1,4 @@
-[代码仓库](https://github.com/Xiaokang2022/tkintertools)
+[代码仓库](..)
 ·
 [问题反馈](../issues)
 ·
