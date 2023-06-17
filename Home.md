@@ -26,8 +26,8 @@
 
 * [仓库介绍](../blob/master/README.md)
 * [更新日志](../blob/master/CHANGELOG.md)
-* [阶段目标](../blob/master/TODO.md)
 * [项目证书](../blob/master/LICENSE.txt)
+* [待办事项](../blob/master/TODO.md)
 
 ---
 当前 Wiki 正在逐步完善中，空缺的部分会慢慢补充完整的！感谢大家的支持！
