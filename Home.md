@@ -20,7 +20,7 @@
 3. [主要的工具类 [更新中]](https://github.com/Xiaokang2022/tkintertools/wiki/主要的工具类)
 4. [主要的工具函数 [更新中]](https://github.com/Xiaokang2022/tkintertools/wiki/主要的工具函数)
 5. [3D 绘图子模块 [更新中]](https://github.com/Xiaokang2022/tkintertools/wiki/3D%20绘图子模块)
-6. [全部常量](https://github.com/Xiaokang2022/tkintertools/wiki/全部常量)
+6. [全部常量](./docs/%E5%85%A8%E9%83%A8%E5%B8%B8%E9%87%8F)
 
 ### 更多
 
