@@ -16,22 +16,22 @@ tkintertools 的控件并非真实的控件，而是在 tkinter 模块中 `Canva
 ### 模块优点
 
 tkintertools 完全没有使用任何第三方模块和库的，同时它也没有任何依赖包（除了 tkinter 本身），它的功能完全由内置模块和函数实现，而且它还是跨平台的！  
-它和 tkinter 最大的不同在于，它的控件并非真实的控件，而是在 tkinter 模块中 Canvas 对象中绘制而成的，这就赋予了 tkintertools 控件一些在 tkinter 中没有的特性，列举如下：
+它的控件是在 tkinter 模块中 `Canvas` 对象中绘制而成的，这就赋予了 tkintertools 控件一些在 tkinter 中没有的特性，列举如下：
 
-* 控件背景可以是透明的（实际上是没有背景颜色）；
+* 控件背景可以是透明的（实际上就是没有填充颜色）；
 * 控件的样式可以是自定义的（比如按钮有圆角）；
-* 控件的创建速度远大于 tkinter 的控件（除了 Canvas 控件）；
+* 控件的创建速度远大于 tkinter 的控件（除了 `Canvas` 控件）；
 
 ### 模块缺点
 
-模块使用了 Canvas 对象作为底层基础，必然就牺牲了一些特性，同时还产生了一些缺点：
+模块使用了原生的 `Canvas` 对象作为底层基础，必然就牺牲了一些特性，同时还产生了一些缺点：
 
 * 虚拟的控件无法获取焦点；
-* 虚拟的控件在文本输入和显示的功能上存在一些缺陷，文本可能会显示在边框外面（这个缺陷不是很明显，但强迫症就有点难受了，比如我）；
+* 虚拟的控件在文本输入和显示的功能上存在一些缺陷，文本可能会显示在边框外面，有时候还会出现严重的错误，直接使程序崩溃（这个缺陷很难被触发，但仍需要我去解决）；
 
 ## 特色功能
 
-下面列举一些 tkintertools 模块还具有的一些特色功能：
+下面列举一些 tkintertools 模块还具有的一些特色功能（不一定完整）。
 
 ### 可自定义的控件
 
@@ -39,57 +39,92 @@ tkintertools 模块的控件拥有许多参数供我们设置，比如圆角的�
 这里要说明的是，每个控件可以设置的关联事件不止一种，在鼠标经过控件时可以绑定事件，鼠标点击控件也可以，鼠标点击后松开也行等等。  
 文本和边框以及控件的填充色也是类似的，在鼠标经过控件、点击控件、点击后松开都可以设定颜色。  
 文本类控件还能够从右边逐步输入文本，文本输入提示符也可以不是单调无趣的竖线，可以是其他的，比如下划线等。  
-最后，大家可以看一下 [test.py](test.py) 文件里面的示例，这个示例展示了 tkintertools 模块的绝大部分功能，示例中更有隐藏的 “多彩变幻” 彩蛋哦！
+
+下面给大家看个自定义进度条的图，让大家感受一下效果！
+
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ProgressbarTest.png)
 
 ### 自动控制大小
 
 tkintertools 中的控件，其大小和形状可以随着窗口的变化而成比例地变化，不仅仅是控件中的文本，Canvas 绘制的图形也会随之变动，更让人兴奋的是，png 类型的图片也会随之成比例地缩放！当然，你也可以设定参数让其不随之变动，也可以设定参数使其在缩放的时候保持横纵方向的比例。  
 总之，很方便，很舒适！
 
+下面一张图展示了什么叫“解放双手，全自动控制”！顺便一提，下面的是旧版 tkintertools 的测试图像（暂时把图拿来充数）
+
+![gif](https://img-blog.csdnimg.cn/84ae6090ec884f19935fde4db9948a05.gif)
+
 ### 高清显示
 
-> **Note**  
-> 此部分仍在完善中，可能表述有误，作者正在拼命地完善此部分！！！
+其实这是 tkinter 的一个 bug 没有修复而已……这是在 Windows 系统上独有的问题，对于电脑缩放比率不是 100% 的伙计们而言，这个问题就会出现，也就是窗口模糊。但好在 tkintertools 解决了这个问题！
 
-### 轻松移动控件
+下面是不使用 tkintertools，原生 tkinter 的窗口：
 
-> **Note**  
-> 此部分仍在完善中，可能表述有误，作者正在拼命地完善此部分！！！
+![png]()
+
+下面我们采用一样的控件（都是 tkinter 的原生控件），使用 tkintertols 进行混合开发，效果如图：
+
+![png]()
+
+这里可不是我故意改变了图片的清晰度！这在我的笔记本电脑上是真实存在的效果！下面是我笔记本的缩放比率（显然不是 100%）：
+
+![png]()
+
+### 简单的动画效果
+
+通过 tkintertools ，要实现一个简单的动画效果十分容易，下面就是一个示例（旧版图片，拿来暂时充数）：
+
+![gif](https://img-blog.csdnimg.cn/2813591624c846f198aa5347bf30c1cc.gif)
+
+当然，不仅仅是这样的动画效果，还可以这样：
+
+![gif](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//MoveTest.gif)
 
 ### 渐变色
 
-> **Note**  
-> 此部分仍在完善中，可能表述有误，作者正在拼命地完善此部分！！！
+渐变色实际上并不是主要的功能，只是 tkintertools 附带的功能。  
+下面是一个简单的渐变色示例：
 
-### 自动适应 DPI
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ColorTest.png)
 
-> **Note**  
-> 此部分仍在完善中，可能表述有误，作者正在拼命地完善此部分！！！
+下面这张是不是更加逼真呢？
+
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//Test_Draw.png)
 
 ### 详细的类型提示
 
-参考 [PEP 526](https://peps.python.org/pep-0526/)、[PEP 586](https://peps.python.org/pep-0586/)、[PEP 604](https://peps.python.org/pep-0604/) 和 [PEP 612](https://peps.python.org/pep-0612/)，我采用了最兼容的方式去实现详细的类型提示，可适用 IDE 有 VScode、Pycharm 等。  
+参考 [PEP 526](https://peps.python.org/pep-0526/)、[PEP 586](https://peps.python.org/pep-0586/)、[PEP 604](https://peps.python.org/pep-0604/) 和 [PEP 612](https://peps.python.org/pep-0612/)，tkintertools 采用了最兼容的方式去实现详细的类型提示，可适用 IDE 有 VScode、Pycharm 等。  
 那什么是类型提示呢？话不多说，直接看图就行：
 
-![type_hint.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/type_hint_vscode.png)
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/type_hint_vscode.png)
 
 在 VSCode 编辑器中，当鼠标移至类或者函数的名字上面时，会自动显示该类或者函数的注释文档。通过这种方式，不需要看太多的帮助文档和资料就能熟练地使用 tkintertools 模块！
 
+这些东西，对应到源代码上去就是这些：
+
+![png]()
+
 ### 跨平台
 
-[test.py](test.py) 在 Windows 系统（**Windows10**）上运行的界面如下：
+测试程序在 Windows 系统（Windows10）上运行的界面如下：
 
-![test_windows10.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows10.png)
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows10.png)
 
-[test.py](test.py) 在 Linux 系统（**Ubuntu22.04**）上运行的界面如下：
+测试程序在 Linux 系统（WSL-Ubuntu22.04）上运行的界面如下：
 
-![test_linux.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_linux.png)
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_linux.png)
 
-[test.py](test.py) 在 Windows 系统（**Windows11**）上运行的界面如下(智能控制圆角半径)：
+测试程序在 Windows 系统（Windows11）上运行的界面如下（智能控制圆角半径）：
 
-![test_windows11.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows11.png)
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows11.png)
+
+如你所见，在多个不同的平台上都是可以运行的。
 
 ### 3D 绘图
 
-> **Note**  
-> 此部分仍在完善中，可能表述有误，作者正在拼命地完善此部分！！！
+tkintertools 可以方便快捷地绘制一些直边的几何体以及单独的点、线和面，以及进行一些简单的操作，如平移、旋转、缩放等。
+
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/news.png)
+
+---
+
+更多新的功能可能在此处还未更新，请到 [仓库首页](..) 进行查看！

@@ -1,10 +1,8 @@
-> **Note**  
-> 以下内容是从 README.md 直接搬运过来的，可以阅读，但不保证没有错误！
+> **Warning**  
+> 以下内容是从以前的 README.md 中直接搬运过来的，可以阅读，但不保证没有错误（毕竟版本可能与现有的不一致）！  
+> 此部分在后续将被删除！
 
 ---
-
-Each non internal class and function in the module will be described in detail here  
-这里会详细说明模块中的每个非内部类和函数
 
 ### Container Widget/容器控件
 
