@@ -83,7 +83,9 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_1.png" alt="pic_1.png" />
+
+![pic_1.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_1.png)
+
 </details>
 
 ### 第二步：添加按钮和文本输入框
@@ -105,7 +107,9 @@ root.mainloop()
 ```
 
 <details><summary><b>点击查看实现效果</b></summary>
-<img src="https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_2.png" alt="pic_2.png" />
+
+![pic_2.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_2.png)
+
 </details>
 
 ### 第三步：给按钮添加相应的功能
@@ -136,4 +140,4 @@ root.mainloop()
 
 在程序的源代码中，我们将鼠标移至我们想要查看的类的方法或者函数名上面时，过一会儿会弹出一个小窗，告诉我们简明文档。
 
-![type_hint_vscode.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/readme_res/type_hint_vscode.png)
+![type_hint_vscode.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/type_hint_vscode.png)
