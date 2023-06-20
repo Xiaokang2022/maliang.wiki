@@ -131,13 +131,6 @@ tkt.Button(page, 185, 120, 145, 40, text='登录', command=lambda: print(psd.get
 root.mainloop()
 ```
 
-## 补充：要学会查看函数或类的方法的文档
+---
 
-查看它们的文档可以让我们快速地知道它们的参数有哪些，以及这些参数的含义、期望类型和默认值。  
-查看的方式有两种，一种是可以在此 Wiki 中查看，另一种是直接在 IDE 中查看。前者文档比较详细，后者比较简明。
-
-此处只说明如何通过 IDE 直接查看简明文档。以 VSCode 为例：
-
-在程序的源代码中，我们将鼠标移至我们想要查看的类的方法或者函数名上面时，过一会儿会弹出一个小窗，告诉我们简明文档。
-
-![type_hint_vscode.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/type_hint_vscode.png)
+恭喜你！看到这里说明你已经掌握如何使用 tkintertools 来编写一个简单的界面程序了！

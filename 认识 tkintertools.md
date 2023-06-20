@@ -55,19 +55,19 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 ### 高清显示
 
-其实这是 tkinter 的一个 bug 没有修复而已……这是在 Windows 系统上独有的问题，对于电脑缩放比率不是 100% 的伙计们而言，这个问题就会出现，也就是窗口模糊。但好在 tkintertools 解决了这个问题！
+其实这是 tkinter 的一个 bug 没有修复而已……这是在 Windows 系统上独有的问题，对于电脑缩放比率不是 100% 的伙计们而言，这个问题就会出现，也就是窗口模糊。但好在 tkintertools 解决了这个问题！顺便一提，这个解决办法是在 Python 内置库 `idlelib` 中找到的。tkintertools 只是对这个方法进行了一些简单的封装。
 
-下面是不使用 tkintertools，原生 tkinter 的窗口：
+我们以 IDLE 为例，若是不执行处理 DPI 的相关功能，效果是这样的：
 
-![png]()
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_0.png)
 
-下面我们采用一样的控件（都是 tkinter 的原生控件），使用 tkintertols 进行混合开发，效果如图：
+若是执行了相关的函数，效果是这样的：
 
-![png]()
+![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_1.png)
 
-这里可不是我故意改变了图片的清晰度！这在我的笔记本电脑上是真实存在的效果！下面是我笔记本的缩放比率（显然不是 100%）：
+这两张图片的清晰度完全不一样，这里可不是我故意改变了图片的清晰度！这在我的笔记本电脑上是真实存在的效果！下面是我笔记本的缩放比率（显然不是 100%）：
 
-![png]()
+![png](res/my_scale.png)
 
 ### 简单的动画效果
 
@@ -99,9 +99,9 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 在 VSCode 编辑器中，当鼠标移至类或者函数的名字上面时，会自动显示该类或者函数的注释文档。通过这种方式，不需要看太多的帮助文档和资料就能熟练地使用 tkintertools 模块！
 
-这些东西，对应到源代码上去就是这些：
+这些类型提示，对应到源代码上去就是这些注释文档：
 
-![png]()
+![png](res/type_hint_source.png)
 
 ### 跨平台
 
