@@ -42,7 +42,7 @@ tkintertools 模块的控件拥有许多参数供我们设置，比如圆角的�
 
 下面给大家看个自定义进度条的图，让大家感受一下效果！
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ProgressbarTest.png)
+![png](res/ProgressbarTest.png)
 
 ### 自动控制大小
 
@@ -59,11 +59,11 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 我们以 IDLE 为例，若是不执行处理 DPI 的相关功能，效果是这样的：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_0.png)
+![png](res/SetProcessDpiAwareness_0.png)
 
 若是执行了相关的函数，效果是这样的：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_1.png)
+![png](res/SetProcessDpiAwareness_1.png)
 
 这两张图片的清晰度完全不一样，这里可不是我故意改变了图片的清晰度！这在我的笔记本电脑上是真实存在的效果！下面是我笔记本的缩放比率（显然不是 100%）：
 
@@ -77,25 +77,25 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 当然，不仅仅是这样的动画效果，还可以这样：
 
-![gif](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//MoveTest.gif)
+![gif](res/MoveTest.gif)
 
 ### 渐变色
 
 渐变色实际上并不是主要的功能，只是 tkintertools 附带的功能。  
 下面是一个简单的渐变色示例：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ColorTest.png)
+![png](res/ColorTest.png)
 
 下面这张是不是更加逼真呢？
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//Test_Draw.png)
+![png](res/Test_Draw.png)
 
 ### 详细的类型提示
 
 参考 [PEP 526](https://peps.python.org/pep-0526/)、[PEP 586](https://peps.python.org/pep-0586/)、[PEP 604](https://peps.python.org/pep-0604/) 和 [PEP 612](https://peps.python.org/pep-0612/)，tkintertools 采用了最兼容的方式去实现详细的类型提示，可适用 IDE 有 VScode、Pycharm 等。  
 那什么是类型提示呢？话不多说，直接看图就行：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/type_hint_vscode.png)
+![png](res/type_hint_vscode.png)
 
 在 VSCode 编辑器中，当鼠标移至类或者函数的名字上面时，会自动显示该类或者函数的注释文档。通过这种方式，不需要看太多的帮助文档和资料就能熟练地使用 tkintertools 模块！
 
@@ -107,15 +107,15 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 测试程序在 Windows 系统（Windows10）上运行的界面如下：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows10.png)
+![png](res/test_windows10.png)
 
 测试程序在 Linux 系统（WSL-Ubuntu22.04）上运行的界面如下：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_linux.png)
+![png](res/test_linux.png)
 
 测试程序在 Windows 系统（Windows11）上运行的界面如下（智能控制圆角半径）：
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/test_windows11.png)
+![png](res/test_windows11.png)
 
 如你所见，在多个不同的平台上都是可以运行的。
 

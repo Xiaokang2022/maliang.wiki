@@ -84,7 +84,7 @@ root.mainloop()
 
 <details><summary><b>点击查看实现效果</b></summary>
 
-![pic_1.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_1.png)
+![pic_1.png](res/pic_1.png)
 
 </details>
 
@@ -108,7 +108,7 @@ root.mainloop()
 
 <details><summary><b>点击查看实现效果</b></summary>
 
-![pic_2.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki/pic_2.png)
+![pic_2.png](res/pic_2.png)
 
 </details>
 

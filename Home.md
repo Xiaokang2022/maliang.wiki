@@ -8,7 +8,7 @@
 ### 教程目录
 
 1. [安装 tkintertools](./安装%20tkintertools)
-2. [认识 tkintertools [完善中]](./认识%20tkintertools)
+2. [认识 tkintertools](./认识%20tkintertools)
 3. [尝试编写你的第一个 tkintertools 程序](./尝试编写你的第一个%20tkintertools%20程序)
 4. [学会一些实用的小技巧 [完善中]](./学会一些实用的小技巧)
 5. [混合使用 tkinter [完善中]](./混合使用%20tkinter)

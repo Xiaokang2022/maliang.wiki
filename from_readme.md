@@ -25,7 +25,7 @@
     标签控件的功能和`tkinter.Label`的功能类似，但更加的多元化  
     下面是`Label`控件的外观：  
 
-    ![LabelTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//LabelTest.png)
+    ![LabelTest.png](res/LabelTest.png)
 
     <details><summary><b>源代码</b></summary>
 
@@ -60,7 +60,7 @@
     按钮控件相较于`tkinter.Button`，其自由度更高，`tkinter.Button`只有在按下的时候才能触发绑定的关联事件，而`Button`却可以在鼠标移至按钮上方时、鼠标按下时、鼠标松开时都可以绑定关联事件  
     下面是`Button`控件的外观：
 
-    ![ButtonTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ButtonTest.png)
+    ![ButtonTest.png](res/ButtonTest.png)
 
     <details><summary><b>源代码</b></summary>
 
@@ -95,7 +95,7 @@
     复选框控件相对于`tkinter`原生的`tkinter.CheckButton`在使用方面更加地简单，同时颜值也上升了不少  
     下面是`CheckButton`控件的外观：
 
-    ![CheckButtonTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//CheckButtonTest.png)
+    ![CheckButtonTest.png](res/CheckButtonTest.png)
 
     <details><summary><b>源代码</b></summary>
 
@@ -131,7 +131,7 @@
     输入框控件可以轻松地设置输入的文本位置（靠左、居中和靠右），同时，它可以在鼠标移至输入框上方、鼠标未在输入框上方两种状态显示不同的默认文本  
     下面是`Entry`控件的外观：
 
-    ![EntryTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//EntryTest.png)
+    ![EntryTest.png](res/EntryTest.png)
     
     <details><summary><b>源代码</b></summary>
 
@@ -177,7 +177,7 @@
     文本框类似于输入框，这里就不再赘述  
     下面是`Text`控件的外观：
 
-    ![TextTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//TextTest.png)
+    ![TextTest.png](res/TextTest.png)
     
     <details><summary><b>源代码</b></summary>
 
@@ -213,7 +213,7 @@
     进度条控件相比`tkinter.ttk.Progressbar`，外观上的自由度较大  
     下面是`Progressbar`控件的外观：
 
-    ![ProgressbarTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ProgressbarTest.png)
+    ![ProgressbarTest.png](res/ProgressbarTest.png)
 
     <details><summary><b>源代码</b></summary>
 
@@ -275,7 +275,7 @@
 
     移动函数可以轻松地按一定的规律、移动速度、移动时间去移动`tkintertools`模块内的所有对象，同时兼容了`tkinter`内的对象，即`tkinter`中的对象也可以很方便地移动，甚至它还可以移动窗口的位置！
 
-    ![MoveTest.gif](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//MoveTest.gif)
+    ![MoveTest.gif](res/MoveTest.gif)
     
     <details><summary><b>源代码</b></summary>
 
@@ -329,9 +329,9 @@
     颜色函数可以轻松求出一个颜色到另外一个颜色的过渡颜色，因此可以轻松得到渐变色的效果，同时，改变传入的参数还可以得到传入颜色的对比色  
     第二张图是 test.py 在图像测试中绘制的图案
 
-    ![ColorTest.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//ColorTest.png)
+    ![ColorTest.png](res/ColorTest.png)
 
-    ![Test_Draw.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//Test_Draw.png)
+    ![Test_Draw.png](res/Test_Draw.png)
 
     <details><summary><b>源代码</b></summary>
 
@@ -362,18 +362,18 @@
 
     `askfont`函数可以打开默认的字体选择窗口，这个窗口虽然是默认的，但它实际上无法在`tkinter`中打开，因为`tkinter`并没有对应的 API 能够做到这一点。但是，`tkintertools`调用并封装了原生的 tcl 的命令，使得字体选择框能够被我们使用。
 
-    ![font.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//font.png)
+    ![font.png](res/font.png)
 
 5. `SetProcessDpiAwareness`: <a name="DPI">DPI 级别设置函数</a>
 
     这个函数实际上只是对函数`ctypes.WinDLL('shcore').SetProcessDpiAwareness`的一个简单包装，其值可为 0、1 和 2，分别代表程序 DPI 的不同级别，那么缩放效果也就不同，`tkintertools`选择的值是 1，但程序默认值实际为 0  
     下面是未执行这个函数的效果
     
-    ![SetProcessDpiAwareness_0.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_0.png)
+    ![SetProcessDpiAwareness_0.png](res/SetProcessDpiAwareness_0.png)
 
     <p>下面是执行了这个函数的效果</p>
 
-    ![SetProcessDpiAwareness_1.png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/Wiki//SetProcessDpiAwareness_1.png)
+    ![SetProcessDpiAwareness_1.png](res/SetProcessDpiAwareness_1.png)
 
     从上面的两张图中可以很明显的看出第一张很模糊，第二张很清晰，这就是 DPI 级别不同的原因，不过这一点在屏幕缩放比不是 100% 的时候才会出现  
     大家对上面的图肯定很熟悉，这不就是 IDLE 吗！？对，这个的问题的解决办法也是来自于 IDLE 的源代码 [pyshell.py line 18~20]  
