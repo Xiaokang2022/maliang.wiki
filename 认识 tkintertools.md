@@ -69,7 +69,7 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 下面一张图展示了什么叫“解放双手，全自动控制”！顺便一提，下面的是旧版 tkintertools 的测试图像（暂时把图拿来充数）
 
-![gif](https://img-blog.csdnimg.cn/84ae6090ec884f19935fde4db9948a05.gif)
+![gif](res/autosize.gif)
 
 ### 高清显示
 
@@ -91,7 +91,7 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 通过 tkintertools ，要实现一个简单的动画效果十分容易，下面就是一个示例（旧版图片，拿来暂时充数）：
 
-![gif](https://img-blog.csdnimg.cn/2813591624c846f198aa5347bf30c1cc.gif)
+![gif](res/old_animation.gif)
 
 当然，不仅仅是这样的动画效果，还可以这样：
 
@@ -141,7 +141,7 @@ tkintertools 中的控件，其大小和形状可以随着窗口的变化而成�
 
 tkintertools 可以方便快捷地绘制一些直边的几何体以及单独的点、线和面，以及进行一些简单的操作，如平移、旋转、缩放等。
 
-![png](https://raw.githubusercontent.com/Xiaokang2022/tkintertools/master/news.png)
+![png](res/3d_side.png)
 
 ---
 

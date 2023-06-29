@@ -17,15 +17,15 @@ tkintertools 是跨平台的，至少可以在下面多个平台上运行：
 
 同时支持以下版本的 Python：
 
-![Python3.8](https://img.shields.io/badge/Python-3.8.*-blue?logo=python)
-![Python3.9](https://img.shields.io/badge/Python-3.9.*-blue?logo=python)
-![Python3.10](https://img.shields.io/badge/Python-3.10.*-blue?logo=python)
-![Python3.11](https://img.shields.io/badge/Python-3.11.*-blue?logo=python)
-![Python3.12](https://img.shields.io/badge/Python-3.12.*-blue?logo=python)
+![Python3.8.*](https://img.shields.io/badge/Python-3.8.*-blue?logo=python)
+![Python3.9.*](https://img.shields.io/badge/Python-3.9.*-blue?logo=python)
+![Python3.10.*](https://img.shields.io/badge/Python-3.10.*-blue?logo=python)
+![Python3.11.*](https://img.shields.io/badge/Python-3.11.*-blue?logo=python)
+![Python3.12.*](https://img.shields.io/badge/Python-3.12.*-blue?logo=python)
 
 相关的依赖包（小部分 Python 没有自带）：
 
-![tkinter](https://img.shields.io/badge/tkinter-8.6.*-yellow)
+![tkinter8.6.*](https://img.shields.io/badge/tkinter-8.6.*-yellow)
 
 ## 获取稳定版
 
@@ -43,8 +43,12 @@ pip install tkintertools
 
 若想要提前获取更多新功能的 `tkintertools`，可以安装 dev 版的 `tkintertools`！
 
+> **Note**  
+> 开发版本必须要指定版本号才能下载！若不指定版本号，则将会下载最新的稳定版本！  
+> 开发版本号可在仓库中的 README.md 中找到，一般格式为版本号后加 `.dev*`，下面的只是一个格式，并非具体的版本号！
+
 ```
-pip install tkintertools-dev
+pip install tkintertools==*.*.*.dev*
 ```
 
 > **Warning**  
