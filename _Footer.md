@@ -1,9 +1,9 @@
-[代码仓库](..)
+[Repository](..)
 ·
-[问题反馈](../issues)
+[Issues](../issues)
 ·
-[提交贡献](../pulls)
+[Pull requests](../pulls)
 ·
-[讨论交流](../discussions)
+[Discussions](../discussions)
 ·
-[联系我们](mailto:2951256653@qq.com)
+[Contact us](mailto:2951256653@qq.com)
